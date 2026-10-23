@@ -1,6 +1,6 @@
 # AI Collaboration Report – Iteration 2 – Prompt Log
 
-Contributor: Minsun, Hyun, Zahra, Jinwoo. Tools: ChatGPT/Codex.
+Contributor: Minsun Kim (Project Manager). Tools: ChatGPT/Codex.
 
 [Back to the Iteration 2 report](https://github.com/snuhcs-course/swpp-2026-project-team-06/wiki/AI-Collaboration-Report---Iteration-2) ([repository source](AI-Collaboration-Report---Iteration-2.md))
 
@@ -19,8 +19,6 @@ Input wording is not rewritten. Names/IDs, credentials, account aliases, emails,
 Entries are filtered by recorded event timestamp. The privately retained session ZIP preserves whole overlapping sessions and may contain earlier context. Native archive locators support private verification; they are not public download links. No agent responses or full session transcripts are reproduced in this page.
 
 For the eTL AI Collaboration Report, cite this Wiki page instead of repeating the full log, following the Q3 clarification supplied by the user. The live Wiki page is updated automatically after the corresponding repository branch is merged into `main`.
-
-# Minsun Kim
 
 ## Input records
 
