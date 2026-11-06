@@ -2,6 +2,431 @@
 
 > Generated from `docs/wiki/meetings/`. Do not edit this page on the Wiki.
 
+## 2026-11-06 — Asynchronous iteration closeout
+
+- **Contributors**: Minsun Kim, Jinwoo Jang, Zahra
+- **Record type**: Retrospective summary of development coordination in the supplied Kakao export; attendance and duration are not inferred.
+- **Source**: CSV rows 1536–1557 (header is row 1), messages dated 2026-11-06; times retain the export's display. Personal conversation, credentials and private meeting links are excluded.
+- **Related work**: [Daily log and schedule, #309](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/309)
+
+### Agenda
+
+- Collect the remaining demo, AI report and HE evidence.
+- Reconcile the final I3 package.
+
+### Discussion
+
+- **Progress reported:** Minsun replaced the planned spoken closeout with group-chat coordination and took responsibility for assembling the deliverables. She requested AI support/product-registration demos and asked the members who observed the class session to document those observations; she would incorporate the official evaluator sheet. Jinwoo shared PR #470 for his AI report and draft explanation. Zahra shared demo PR #466 and reported her AI contribution merged. At 21:32 Minsun reported resolving conflicts, merging and checking the supplied material. These are dated contributor statements, separate from the later repository verification.
+- **Next:** finish the remaining consumer work, add Minsun's AI evidence, reconcile the reports and schedule, and complete the final package/second-person review.
+- **Blockers:** consumer repair work and final consolidation were still in progress in the closing development update. No I3 submission receipt or completed second-person review appears in the supplied export.
+
+### Decisions
+
+- Use asynchronous messages for the closeout and keep one packaging owner.
+- Combine official peer feedback with clearly attributed direct observations.
+
+### Action Items
+
+| Item | Owner | Issue |
+| -- | -- | -- |
+| Integrate Minsun's curated AI collaboration evidence | Minsun Kim | [#311](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/311) |
+| Finalize documents, HE and schedule candidates | Minsun Kim / feature owners | [#312](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/312) |
+| Arrange second-person review and retain the eTL receipt | Minsun Kim / teammate reviewer | [#313](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/313) |
+
+
+---
+
+## 2026-11-05 — CI policy and closeout coordination
+
+- **Contributors**: Hyun Park, Jinwoo Jang
+- **Record type**: Retrospective summary of development coordination in the supplied Kakao export; attendance and duration are not inferred.
+- **Source**: CSV rows 1530–1535 (header is row 1), messages dated 2026-11-05; times retain the export's display. Personal conversation, credentials and private meeting links are excluded.
+- **Related work**: [Daily log and schedule, #309](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/309)
+
+### Agenda
+
+- Share CI/review workflow changes and prepare final I3 evidence.
+
+### Discussion
+
+- **Progress reported:** Hyun announced merge-queue use, required checks, per-issue task-record files and the location of the 4 November HE results. He reported reducing PR CI duration from about 21 to 7 minutes; that is a team status report, not a fresh benchmark in these minutes. Hyun asked the team to test through the Vercel default domains to avoid contaminating official-site analytics. Jinwoo confirmed the next-day I3 deadline and planned to finish his AI report early.
+- **Next:** use the revised workflow, complete the contributor evidence and review the final documents.
+- **Blockers:** the merge queue was newly enabled and the team was asked to report operational problems. Reported HE repairs still require their own evidence rather than a blanket readiness claim.
+
+### Decisions
+
+- Use Merge when ready and the required CI checks.
+- Keep issue-specific records under each folder's tasks directory.
+- Use the designated Vercel test domains for browser checks.
+
+### Action Items
+
+| Item | Owner | Issue |
+| -- | -- | -- |
+| Complete contributor AI collaboration evidence | Contributors | [#311](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/311) |
+| Verify the final document/package dependencies | Minsun Kim / feature owners | [#312](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/312) |
+
+
+---
+
+## 2026-11-04 — Peer HE and evidence-driven improvement
+
+- **Contributors**: Minsun Kim, Jinwoo Jang, Hyun Park
+- **Record type**: Retrospective summary of development coordination in the supplied Kakao export; attendance and duration are not inferred.
+- **Source**: CSV rows 1514–1529 (header is row 1), messages dated 2026-11-04; times retain the export's display. Personal conversation, credentials and private meeting links are excluded.
+- **Related work**: [Daily log and schedule, #309](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/309)
+
+### Agenda
+
+- Prepare the TA demonstration and collect class-evaluation feedback.
+- Use evidence to justify follow-up changes.
+
+### Discussion
+
+- **Progress reported:** Minsun shared the TA meeting materials and requested demonstrations of AI customer support and AI product registration; Jinwoo proposed showing the flows live. Hyun reported addressing feedback. Jinwoo relayed TA feedback that usability changes need supporting interviews/A/B evidence where appropriate, and AI changes need comparable before/after measurements across several dimensions.
+- **Next:** consolidate the actual evaluator sheets, separate observations from proposed fixes, and measure the effects of changes under comparable conditions.
+- **Blockers:** screenshots/files mentioned in chat are not available as complete evaluation evidence within this CSV. The peer sheet and committed evaluation records provide the detailed findings.
+
+### Decisions
+
+- Do not justify an improvement only by saying it appears preferable.
+- Use measured failure recovery and comparable metrics for AI changes, retaining the limitations of the method.
+
+### Action Items
+
+| Item | Owner | Issue |
+| -- | -- | -- |
+| Consolidate peer findings and remediation decisions | Minsun Kim / feature owners | [#305](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/305) |
+| Summarize methods, findings and limits in Testing Documentation | Minsun Kim | [#310](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/310) |
+
+
+---
+
+## 2026-11-03 — HE readiness review and human–agent responsibilities
+
+- **Contributors**: Minsun Kim, Jinwoo Jang, Hyun Park, Zahra
+- **Record type**: Retrospective summary of development coordination in the supplied Kakao export; attendance and duration are not inferred.
+- **Source**: CSV rows 1480–1513 (header is row 1), messages dated 2026-11-03; times retain the export's display. Personal conversation, credentials and private meeting links are excluded.
+- **Related work**: [Daily log and schedule, #309](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/309)
+
+### Agenda
+
+- Review evaluator access, sample data and devices before the HE deadline.
+- Respond to feedback on evaluation evidence and human responsibility.
+
+### Discussion
+
+- **Progress reported:** the team selected a 22:00 remote review and agreed to submit web evaluator links with prepared producer data; Hyun also shared an internal Android release. Hyun reported manually trying consumer/producer login, browsing, orders and chat, while noting remaining wording/state/keyboard problems. Jinwoo shared the HE package and deterministic draft-scoring method, including its semantic/fluency limitations. Minsun announced the revised HE package and intention to submit at 23:59:36; the CSV does not contain an independently verified eTL receipt.
+- **Next:** repair the remaining reported issues, strengthen per-role evaluation plans, and make the human/agent split explicit in the repository and reports.
+- **Blockers:** setup problems and some UI defects remained under repair. Positive walkthrough feedback is not a pass for every matrix case or live payment.
+
+### Decisions
+
+- Keep a human accountable for scope, design, understanding the diff, review and release decisions; agents may investigate, draft, implement and report tests.
+- Apply stronger human review to high-risk data/authentication/migration/AI changes.
+- Distinguish deterministic scoring, semantic review, actual provider calls and demonstrations when reporting AI quality.
+
+### Action Items
+
+| Item | Owner | Issue |
+| -- | -- | -- |
+| Publish the responsibility/risk-review policy | Zahra / team | Repository review-policy workstream |
+| Reconcile per-role user-story evaluation plans | Minsun Kim / feature owners | I3 evaluation workstreams |
+| Repair and verify remaining HE readiness issues | Feature owners | HE follow-up register |
+
+
+---
+
+## 2026-11-02 — Class heuristic-evaluation preparation
+
+- **Contributors**: Jinwoo Jang, Minsun Kim, Zahra
+- **Record type**: Retrospective summary of development coordination in the supplied Kakao export; attendance and duration are not inferred.
+- **Source**: CSV rows 1474–1479 (header is row 1), messages dated 2026-11-02; times retain the export's display. Personal conversation, credentials and private meeting links are excluded.
+- **Related work**: [Daily log and schedule, #309](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/309)
+
+### Agenda
+
+- Prepare the class HE environment and pre-submission review.
+
+### Discussion
+
+- **Progress reported:** Jinwoo relayed the class announcement for HE on 4 November and the 3 November 23:59 environment-submission deadline. Required preparation included installable APKs or an acceptable deployed URL, test accounts/data, two laptops, device readiness and server connectivity. Minsun proposed a remote preparation meeting; Jinwoo and Zahra indicated evening availability.
+- **Next:** prepare the environment before the meeting and use the meeting for readiness review.
+- **Blockers:** preparation and meeting time were not yet confirmed complete in these messages. A forwarded requirement is not a completed environment check.
+
+### Decisions
+
+- Prepare a reproducible evaluator environment rather than relying on personal accounts or an unprepared live demonstration.
+
+### Action Items
+
+| Item | Owner | Issue |
+| -- | -- | -- |
+| Prepare test data/accounts and access instructions | Feature owners | HE environment workstream |
+| Confirm the readiness-review meeting and submission plan | Minsun Kim | [#309](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/309) |
+
+
+---
+
+## 2026-10-31 — Ownership corrections and repair sequencing
+
+- **Contributors**: Jinwoo Jang, Minsun Kim
+- **Record type**: Retrospective summary of development coordination in the supplied Kakao export; attendance and duration are not inferred.
+- **Source**: CSV rows 1456–1473 (header is row 1), messages dated 2026-10-31; times retain the export's display. Personal conversation, credentials and private meeting links are excluded.
+- **Related work**: [Daily log and schedule, #309](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/309)
+
+### Agenda
+
+- Clarify whether to repair reported defects immediately.
+- Correct the task-owner assignments.
+
+### Discussion
+
+- **Progress reported:** Jinwoo asked whether to wait for a complete test round or repair incoming findings; Minsun supported making feasible repairs as findings arrived. Jinwoo identified consumer tasks assigned to him and a swap between AI support and product drafting. Minsun reported correcting the first assignment set; Jinwoo corrected the remaining producer/AI split and Minsun acknowledged it.
+- **Next:** check the complete owner list against role boundaries before further publication and keep verification tied to each repair.
+- **Blockers:** incorrect ownership initially obscured responsibility. These were corrected assignments in the team's coordination record, not evidence that every dependent task was already complete.
+
+### Decisions
+
+- Consumer work stays with Hyun/Minsun; product/source drafting with Jinwoo; AI support and manager work with Zahra, subject to the actual Linear owner record.
+- Recheck assignments after any bulk task update.
+- Continue feasible repairs as feedback arrives.
+
+### Action Items
+
+| Item | Owner | Issue |
+| -- | -- | -- |
+| Verify the full owner list after reassignment | Minsun Kim / feature owners | [#300](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/300) |
+| Implement prioritized repairs and rerun affected checks | Feature owners | I3 remediation workstreams |
+
+
+---
+
+## 2026-10-30 — Administrator access recovery update
+
+- **Contributors**: Hyun Park
+- **Record type**: Retrospective summary of development coordination in the supplied Kakao export; attendance and duration are not inferred.
+- **Source**: CSV rows 1455 (header is row 1), messages dated 2026-10-30; times retain the export's display. Personal conversation, credentials and private meeting links are excluded.
+- **Related work**: [Daily log and schedule, #309](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/309)
+
+### Agenda
+
+- Restore administrator access after expiry.
+
+### Discussion
+
+- **Progress reported:** Hyun attributed the access problem to a seven-day expiry and reported redeploying a renewed administrator credential.
+- **Next:** the affected user should confirm access through the normal login flow.
+- **Blockers:** no follow-up access confirmation appears in this day's single message. This is an asynchronous update, not a recorded standup meeting.
+
+### Decisions
+
+- Record the reported recovery while keeping a successful user login separate from the deployment statement.
+
+### Action Items
+
+| Item | Owner | Issue |
+| -- | -- | -- |
+| Confirm normal administrator login works | Affected feature owner / Hyun Park | Administrator access workstream |
+
+
+---
+
+## 2026-10-29 — Scope publication and test-access follow-up
+
+- **Contributors**: Minsun Kim, Jinwoo Jang, Hyun Park
+- **Record type**: Retrospective summary of development coordination in the supplied Kakao export; attendance and duration are not inferred.
+- **Source**: CSV rows 1446–1454 (header is row 1), messages dated 2026-10-29; times retain the export's display. Personal conversation, credentials and private meeting links are excluded.
+- **Related work**: [Daily log and schedule, #309](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/309)
+
+### Agenda
+
+- Publish the I3 sequence and clarify evaluation dates.
+- Resolve administrator access needed for ongoing work.
+
+### Discussion
+
+- **Progress reported:** Minsun consolidated feedback and announced that the I3 tasks were uploaded to Linear. The announced sequence covered scope/setup, functional and AI evaluation, independent HE, prioritized repairs, and final documentation/demo/submission. The team recognized that the class HE session was scheduled for 4 November. Jinwoo reported merging consumer/producer support access through the Farmclub chat channel and raised an administrator-access expiry error.
+- **Next:** check the access problem and prepare for the class evaluation date.
+- **Blockers:** administrator access needed investigation; no fix is inferred from the initial acknowledgement.
+
+### Decisions
+
+- Use Linear as the task register for the announced sequence.
+- Account for the 4 November class HE session in the preparation plan.
+
+### Action Items
+
+| Item | Owner | Issue |
+| -- | -- | -- |
+| Investigate administrator access expiry | Hyun Park | Administrator access workstream |
+| Track owner/dependency/date changes in Linear | Minsun Kim | [#309](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/309) |
+
+
+---
+
+## 2026-10-28 — Iteration 3 kickoff and evaluation planning
+
+- **Contributors**: Minsun Kim, Jinwoo Jang, Hyun Park, Zahra
+- **Record type**: Retrospective summary of development coordination in the supplied Kakao export; attendance and duration are not inferred.
+- **Source**: CSV rows 1414–1445 (header is row 1), messages dated 2026-10-28; times retain the export's display. Personal conversation, credentials and private meeting links are excluded.
+- **Related work**: [Daily log and schedule, #309](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/309)
+
+### Agenda
+
+- Agree the I3 planning and evaluation direction.
+- Collect feedback before publishing the Linear task plan.
+
+### Discussion
+
+- **Progress reported:** the team confirmed an 18:30 remote kickoff. Minsun shared an I3 kickoff document and the iteration brief: define success criteria, test key journeys systematically, and use numerical evidence where appropriate, especially for AI components. Minsun invited edits/feedback after the meeting; Jinwoo later reported no major changes to propose.
+- **Next:** consolidate the feedback and publish the task list and owner assignments in Linear.
+- **Blockers:** this CSV is a coordination record, not the full spoken meeting transcript. The linked planning document describes proposed journeys and criteria; this entry does not claim all proposals were experimentally achieved.
+
+### Decisions
+
+- Use explicit success criteria and recorded evidence for I3 evaluation.
+- Make planning feedback visible before publishing the task register.
+- Keep demonstrations separate from evidence of functional or AI quality.
+
+### Action Items
+
+| Item | Owner | Issue |
+| -- | -- | -- |
+| Consolidate the task plan and publish it in Linear | Minsun Kim | [#300](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/300) |
+| Prepare measurable journey criteria and reproducible setup | Feature owners / Minsun Kim | I3 test matrix and environment workstreams |
+
+
+---
+
+## 2026-10-27 — Kickoff date confirmation
+
+- **Contributors**: Minsun Kim, Jinwoo Jang, Hyun Park
+- **Record type**: Retrospective summary of development coordination in the supplied Kakao export; attendance and duration are not inferred.
+- **Source**: CSV rows 1407–1413 (header is row 1), messages dated 2026-10-27; times retain the export's display. Personal conversation, credentials and private meeting links are excluded.
+- **Related work**: [Daily log and schedule, #309](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/309)
+
+### Agenda
+
+- Resolve the kickoff date after the scheduling change.
+
+### Discussion
+
+- **Progress reported:** Minsun clarified that the meeting would be the following day, Wednesday, and Hyun acknowledged the correction.
+- **Next:** settle the time and connection details on 28 October.
+- **Blockers:** no development blocker was reported in these scheduling messages. No substantive meeting or feature completion is inferred.
+
+### Decisions
+
+- Use the corrected Wednesday date for the kickoff.
+
+### Action Items
+
+| Item | Owner | Issue |
+| -- | -- | -- |
+| Circulate the confirmed kickoff time and agenda | Minsun Kim | [#300](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/300) |
+
+
+---
+
+## 2026-10-26 — Iteration 3 kickoff scheduling
+
+- **Contributors**: Minsun Kim, Jinwoo Jang, Hyun Park, Zahra
+- **Record type**: Retrospective summary of development coordination in the supplied Kakao export; attendance and duration are not inferred.
+- **Source**: CSV rows 1394–1406 (header is row 1), messages dated 2026-10-26; times retain the export's display. Personal conversation, credentials and private meeting links are excluded.
+- **Related work**: [Daily log and schedule, #309](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/309)
+
+### Agenda
+
+- Find a time for the I3 kickoff.
+
+### Discussion
+
+- **Progress reported:** the team discussed an evening kickoff and initially considered the next evening. A later availability correction led to a proposal for Wednesday after class.
+- **Next:** confirm the revised time and circulate the planning material.
+- **Blockers:** conflicting availability. This entry records scheduling only; the export does not establish that a kickoff took place on this date.
+
+### Decisions
+
+- Reconfirm the meeting time after the availability change; do not treat an earlier proposed slot as a completed meeting.
+
+### Action Items
+
+| Item | Owner | Issue |
+| -- | -- | -- |
+| Confirm the revised kickoff time | Minsun Kim / team | [#300](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/300) |
+
+
+---
+
+## 2026-10-23 — Iteration 2 submission and carryover handoff
+
+- **Contributors**: Minsun Kim, Jinwoo Jang, Hyun Park, Zahra
+- **Record type**: Retrospective summary of development coordination in the supplied Kakao export; attendance and duration are not inferred.
+- **Source**: CSV rows 1365–1393 (header is row 1), messages dated 2026-10-23; times retain the export's display. Personal conversation, credentials and private meeting links are excluded.
+- **Related work**: [Daily log and schedule, #309](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/309)
+
+### Agenda
+
+- Collect each contributor's testing and AI collaboration evidence.
+- Confirm the I2 package and carry unfinished documentation evidence into I3.
+
+### Discussion
+
+- **Progress reported:** Jinwoo reported updating testing, Makefile commands and his AI report; Zahra reported merging her AI report/prompt log and opening a testing-document PR. Hyun reported backend-build recovery with some features still disabled, and placed demo video assets in GitHub Releases.
+- **Next:** check the final document formats and actual effort entries in Linear before packaging. Minsun announced the final submission in the group at 23:48:54; this is a contemporaneous team report, not an independently inspected eTL receipt.
+- **Blockers:** documentation was still arriving after the first requested cutoff. The exported chat does not establish the enabled state of every deployed feature.
+
+### Decisions
+
+- Keep large videos in Releases and reference them from the repository.
+- Include late AI collaboration material in the I3 report rather than silently changing the already prepared I2 summary.
+- Ask contributors to announce completion so the submission owner can reconcile the final snapshot.
+
+### Action Items
+
+| Item | Owner | Issue |
+| -- | -- | -- |
+| Retain late AI collaboration evidence for I3 | Contributors / Minsun Kim | [#311](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/311) |
+| Carry disabled or unverified functionality into the I3 scope review | Minsun Kim / feature owners | [#300](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/300) |
+
+
+---
+
+## 2026-10-22 — Security response and iteration handoff
+
+- **Contributors**: Hyun Park, Jinwoo Jang, Minsun Kim
+- **Record type**: Retrospective summary of development coordination in the supplied Kakao export; attendance and duration are not inferred.
+- **Source**: CSV rows 1334–1364 (header is row 1), messages dated 2026-10-22; times retain the export's display. Personal conversation, credentials and private meeting links are excluded.
+- **Related work**: [Daily log and schedule, #309](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/309)
+
+### Agenda
+
+- Contain an infrastructure-related credential risk and restore a controlled development environment.
+- Prepare the I2 closeout meeting and I3 kickoff.
+
+### Discussion
+
+- **Progress reported:** Hyun temporarily paused services and reported rotating service credentials; Jinwoo helped obtain a replacement through the responsible person. The team noted that Railway builds were still blocked. Hyun reported adding administrator-page continuous deployment; Jinwoo reported merging producer onboarding.
+- **Next:** finish the I2 submission review, add commonly used commands to the root Makefile, and schedule the I3 kickoff for a later day.
+- **Blockers:** backend builds were unavailable at the time of the announcement. The export shows the closeout meeting starting after a delay, but does not contain a complete spoken transcript.
+
+### Decisions
+
+- Use the root Makefile as the common entry point for frequent development commands.
+- Handle I2 finalization first; arrange I3 planning separately.
+
+### Action Items
+
+| Item | Owner | Issue |
+| -- | -- | -- |
+| Check that credential replacement and backend build recovery are complete | Hyun Park / relevant service owner | Infrastructure follow-up |
+| Maintain common setup/test commands in the Makefile | Team | Makefile workstream |
+| Arrange the next iteration kickoff | Minsun Kim | [#300](https://github.com/snuhcs-course/swpp-2026-project-team-06/issues/300) |
+
+
+---
+
 ## 2026-10-21 — Controlled rollout, test-data visibility, and review limits
 
 - **Contributors**: Minsun Kim, Jinwoo Jang, Zahra, Hyun Park
