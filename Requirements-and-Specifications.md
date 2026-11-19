@@ -650,6 +650,7 @@ The detailed missing-anchor, empty-history, failure and session-invalidation rul
 - **WHEN** the buyer, following my farm or not, opens their chat list and our chat
 - **THEN** the chat is listed, my message is visible, and they can reply with an ordinary message without choosing an order, including a chat-level photo such as a deposit receipt (order-level photos and an order attached to a message stay paid-only)
 - **AND** this order is not made a linked order of the chat, so following after it was opened, or unfollowing after, keeps it a normal chat that stays visible while the deposit is awaited; if the order is canceled without payment a non-follower no longer sees it; once the deposit is confirmed it stays visible. Buyers still cannot start an order chat themselves from an unpaid order
+- **AND** a chat I only opened from the order without any message (and with no order chat or inquiry the buyer opened) is not listed for a buyer who does not follow my farm; it appears once any message exists. A follower's list and my own chat list do not change (DEV-362)
 
 ### FEAT-13: Answers and handoff
 
@@ -934,6 +935,8 @@ Source: [FEAT-23](https://github.com/snuhcs-course/swpp-2026-project-team-06/blo
 | N-11 | Availability | 99% monthly uptime once deployed for the I2 pilot |
 | N-12 | Data integrity | Stock is never oversold: payment and stock change succeed or fail together, and a repeated request never charges twice |
 | N-13 | Session security | HTTPS in deployment, login sessions expire after 7 days, and API keys and secrets live only in server environment variables |
+
+**Delivered-order privacy (DEV-254, R-15, AC-14-2, AC-17-13).** All producer order responses, including the All list, replace the recipient name with the fixed `○○○`, return empty phone, postcode, street and unit fields, and return a null delivery note after delivery or purchase confirmation. A later refund does not restore these details. Paid orders before delivery retain the shipping details needed to fulfil them. Existing unpaid-order masking, the consumer's own order view, operator access and stored original data stay unchanged. Tracking-edit retries retain the original non-personal response fields (including the tracking number and version), but enforce current farm ownership and current delivery-data masking even for previously cached responses; this is the privacy exception to AC-17-9. The original I3-PRODORD-05 FAIL is preserved; a corrected build receives separate rerun evidence.
 
 N-04, N-08, N-09, N-10 and N-11 express quality targets, not measured I2 achievements. Fixed development fixtures do not establish independent model accuracy, production p95 latency, load capacity or monthly uptime. These validations remain outstanding. N-02 remains the general accessibility target; the source-editor contract currently uses 44px editing controls, an explicit deviation to reconcile with the 48px target. N-13 describes app JWT sessions; the operator proxy uses a separate approximately 12-hour cookie. Personal-data retention policy remains open (Q-20).
 
