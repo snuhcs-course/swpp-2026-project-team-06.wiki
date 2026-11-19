@@ -2,6 +2,51 @@
 
 > Generated from `docs/wiki/meetings/`. Do not edit this page on the Wiki.
 
+## 2026-11-19 — Login and submission readiness
+
+- **Record window** — 14:30–15:00
+- **Contributor** — Jinwoo Jang
+- **Record type** — Asynchronous status update via KakaoTalk
+
+### Agenda
+
+- Share login readiness and prepare the submission handoff.
+
+### Discussion
+
+- Jinwoo reported earlier that day that operator-issued ID/password login was ready for UAT. He asked the team to update the status of finished work before submission.
+
+### Action Items
+
+| Item | Owner |
+| --- | --- |
+| Update completed issues in Linear | Each team member |
+
+---
+
+## 2026-11-18 — TA feedback and follow-up
+
+- **Record window** — 22:00–22:30
+- **Contributor** — Jinwoo Jang
+- **Record type** — Asynchronous follow-up via KakaoTalk
+
+### Agenda
+
+- Capture the TA's feedback for the next iteration.
+
+### Discussion
+
+- In the earlier TA meeting recap, Jinwoo shared two points. Prioritize overall app readiness if AI draft quality remains weak, and strengthen the experience of following and supporting a farm.
+
+### Action Items
+
+| Item | Owner |
+| --- | --- |
+| Review draft quality when deciding the feature's scope | Team |
+| Consider farm fandom improvements in the next iteration | Team |
+
+---
+
 ## 2026-11-17 — Iteration 4 submission standup
 
 - **Time:** 18:30–19:00 KST (30 minutes)
@@ -21,6 +66,31 @@
 | --- | --- |
 | Submit individual AI collaboration contributions for the team report | Each team member |
 | Update the status and progress of assigned issues in Linear | Each team member |
+
+---
+
+## 2026-11-16 — In-class UAT preparation
+
+- **Record window** — 13:30–14:00
+- **Contributors** — Jinwoo Jang, Minsun Kim
+- **Record type** — Asynchronous preparation via KakaoTalk
+- **In-class UAT participants** — Two classroom testers
+
+### Agenda
+
+- Share instructions and confirm facilitator roles before class.
+
+### Discussion
+
+- Jinwoo shared instructions for the consumer and producer tasks. Minsun was assigned to introduce the price change and the stock shortage during the consumer tasks. Jinwoo was assigned to observe the producer tasks and record outcomes.
+- The classroom workbook contains the two testers' outcomes and satisfaction ratings. The TA's session moved to a separate follow-up.
+
+### Action Items
+
+| Item | Owner |
+| --- | --- |
+| Facilitate the price-change and low-stock scenarios | Minsun |
+| Observe and record the producer scenarios | Jinwoo |
 
 ---
 
@@ -84,6 +154,8 @@
 - For the pilot test, the team will collect qualitative findings (observation notes, SUS and a short interview) and quantitative data from PostHog.
 - The Kakao Business approval has been granted, so the features that depend on it can now be built.
 
+- Jinwoo shared the UAT workbook and reported that he had submitted it.
+
 ### Decisions
 
 - Run real-user testing as a pilot test, not as UAT.
@@ -99,6 +171,32 @@
 | Add the postal code (address search) API | Jinwoo |
 | Contact pilot test participants (farms and consumers) today or tomorrow | Minsun, Jinwoo |
 | Finalize the baseline and evaluation criteria | Zahra |
+
+---
+
+## 2026-11-10 — Classroom UAT scope
+
+- **Record window** — 10:00–10:30
+- **Contributors** — Jinwoo Jang, Minsun Kim
+- **Record type** — Asynchronous coordination via KakaoTalk
+
+### Agenda
+
+- Confirm the scope of classroom UAT.
+
+### Discussion
+
+- Jinwoo shared the draft UAT sheet on 9 November and raised a concern about the number of scenarios. Minsun reviewed the sheet and suggested no changes.
+
+### Decisions
+
+- Focus classroom UAT on reservation and payment. Evaluate the AI features separately.
+
+### Action Items
+
+| Item | Owner |
+| --- | --- |
+| Finalize the classroom UAT sheet around reservation and payment | Jinwoo |
 
 ---
 
