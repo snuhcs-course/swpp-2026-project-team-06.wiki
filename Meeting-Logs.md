@@ -2,6 +2,72 @@
 
 > Generated from `docs/wiki/meetings/`. Do not edit this page on the Wiki.
 
+## 2026-11-24 — PR #795 and generated-page review
+
+- **Record type** — Asynchronous review coordination via KakaoTalk
+- **GitHub** — PR #795
+
+### Discussion
+
+- Jinwoo's PR #795 review raised page organization, repetition, the Korean quality rubric, and whether the selected essential facts were justified.
+- Zahra asked for a focused review of a few generated pages, looking at natural Korean, structure, repetition, and the relevance of the included facts. A review package was shared.
+- The current workflow extracted PDF text. Image extraction for visual polish was still in progress, so this review focused on text accuracy and naturalness.
+
+### Decisions
+
+- Use a small sample to assess the generated pages against the agreed quality criteria.
+- Continue image extraction as a follow-up to the text review.
+
+### Action Items
+
+| Item | Owner |
+| --- | --- |
+| Review the sample for writing and content quality | Jinwoo |
+| Continue image extraction work | Zahra |
+
+---
+
+## 2026-11-23 — UAT cycle 2 and Iteration 5 planning
+
+- **Record type** — Asynchronous coordination via KakaoTalk
+
+### Discussion
+
+- Zahra shared the proposed Iteration 5 ownership split and priorities, including UAT, Alpha/Beta preparation, defect follow-up, and release-readiness work.
+- Zahra shared UAT cycle 2 tester and facilitator materials and a record sheet. Jinwoo reported completing the test and raised an access issue with the facilitator materials.
+- The team agreed that generated pages could be reviewed using a small sample, focusing on organization, repetition, natural Korean, and whether key facts fit the evaluation criteria. They also discussed building AI checks on the existing producer and consumer tasks.
+- Jinwoo shared product feedback for follow-up, including producer order management, chat, and AI responses. He also reported that the OneStore test was complete.
+
+### Decisions
+
+- Use the existing producer and consumer task sets as the starting point for AI feature testing.
+- Review a representative sample of generated pages instead of checking every item.
+
+### Action Items
+
+| Item | Owner |
+| --- | --- |
+| Review generated pages against the agreed quality criteria | Jinwoo |
+| Align the UAT record sheet with the test materials | Zahra |
+
+---
+
+## 2026-11-22 — Iteration 5 kickoff check-in
+
+- **Record type** — Asynchronous coordination via KakaoTalk
+
+### Discussion
+
+- Jinwoo confirmed that his work had been submitted and checked the timing of the next day's kickoff. The team coordinated around availability; no final time is recorded in the messages.
+
+### Action Items
+
+| Item | Owner |
+| --- | --- |
+| Confirm the kickoff time | Team |
+
+---
+
 ## 2026-11-19 — Login and submission readiness
 
 - **Record window** — 14:30–15:00
