@@ -2,6 +2,194 @@
 
 > Generated from `docs/wiki/meetings/`. Do not edit this page on the Wiki.
 
+## 2026-11-30 — In-class Alpha testing and fix triage
+
+- **Record type** — Asynchronous standup via KakaoTalk, around the in-class Alpha testing session
+- **GitHub** — PR #885
+
+### Discussion
+
+- **Alpha preparation.** The course asked each PM to join the team's Slack testing channel before class and invite the team, the assigned testers and the TA. Zahra invited everyone in the afternoon. Jinwoo set up the consumer tester accounts (`uatc2a`–`uatc2d`) and the farmer accounts (`uatp2a`, `uatp2b`), including a news room post, an order waiting for deposit confirmation and an AI handoff question.
+- **Tester guide.** Minsun prepared the consumer tester guide. Zahra added the farmer scenario and posted the final guide (v1.5) in the Slack channel. The last task originally needed a team member to step in during the test, so Zahra changed it. Unlike UAT, no team member intervenes during the Alpha (for example, by changing prices).
+- **Optional farmer tasks.** Testers who finish the consumer tasks early can try the farmer tasks. There are only two farmer accounts, so the accounts are assigned: `uatc2a` uses farm A, `uatc2b` uses farm B, and `uatc2c` and `uatc2d` do only the consumer tasks. The shared tracking sheet did not need an update.
+- **Alpha findings (Jinwoo's triage).**
+  - P0 bugs: going back from order details closes the app when there is no page to go back to (likely the Android app); copying chat text copies the whole screen until a refresh; the AI chat misread a typo (달아요 ↔ 달라요), to be added to the bug set; a farmer login failed, to be checked first as an account assignment problem or a real bug; one AI chat got no reply, to be checked in the logs.
+  - P1 UX: the news room, 1:1 chat and product chat are confusing (three testers, the biggest issue) — let consumers start a product question from the chat tab, open the news screen from "농가 소식 전체", and make the three kinds of chat clearly different; the "판매 품목" entry is hard to find; show a summary of the ordered product at the top of order details; make the buttons on the deposit guide screen ("입금 마쳤어요" and "예약 취소") clearly ranked; ask for confirmation before canceling a reservation; give the news room banner its own color.
+- **AI page drafting (PR #885).** Zahra asked Jinwoo to review PR #885 and try the new product flow on a local setup, with a local database only: upload materials, check the extracted information and images, resolve the open questions, then publish. Jinwoo should try different materials (PDF, image, text, long image). Some known bugs remain and will be fixed later. Jinwoo's review notes: check the formatting, look at the product page UI/UX, and let a tapped photo open larger. Zahra will tell Jinwoo when the PR is finished.
+
+### Decisions
+
+- No team intervention during Alpha tests.
+- Farmer accounts for optional farmer tasks are assigned (`uatc2a` → farm A, `uatc2b` → farm B).
+- Alpha fixes are split into P0 bugs (reproduce, then fix) and P1 UX changes, with items raised by several testers first.
+
+### Action Items
+
+| Item | Owner |
+| --- | --- |
+| Split the Alpha fixes into tasks and assign them | Zahra |
+| Work on the P1 UX items | Jinwoo |
+| Review PR #885 and test the new product flow locally | Jinwoo |
+| Finish PR #885 and tell Jinwoo | Zahra |
+
+---
+
+## 2026-11-29 — ANR telemetry and notification provider
+
+- **Record type** — Asynchronous standup via KakaoTalk
+
+### Discussion
+
+- **ANR telemetry.** The course requires ANR, crash reports, feature usage and response time in telemetry, with an ANR rate under 1%. Zahra found that PostHog reports ANRs only for apps on Google Play, by importing them from Play Console, and its SDK has no ANR detection. Our apps are distributed on OneStore, so PostHog cannot measure ANR for them.
+- **Plan.** Add Sentry to both apps, build them and resubmit to OneStore by Dec 2, aiming for approval before Beta starts on Dec 7. If the builds are not approved by Dec 5, the fallback is the PostHog freeze measure (the app blocked for 5 seconds or more), which ships as an over-the-air update and needs no new review. Hyun agreed: Sentry had been the plan for monitoring from the start, with PostHog for user analytics, and OneStore usually approves quickly.
+- **New-order notifications.** Hyun set the rules: a KakaoTalk notification by default, and a text message when KakaoTalk fails or the farmer prefers texts. Hyun first chose Solapi as the sending service, because KakaoTalk notifications must go through a sending service and it also handles texts. Solapi needs a fixed IP address, which our Railway plan does not have, so Hyun switched to NAVER Cloud SENS. Hyun has applied. The sender number review takes up to 3 business days and the KakaoTalk business channel review takes 3–7 days.
+- **Sentry progress.** Hyun invited the team to Sentry as admins and finished adding Sentry to the apps the same evening (in the merge queue). Hyun will resubmit to OneStore once Sentry is in the privacy policy.
+- **Alpha preparation.** Zahra shared the Beta testing plan and asked Minsun and Jinwoo to finish their Linear tasks before the Alpha test the next day.
+
+### Decisions
+
+- Use Sentry in new store builds for ANR and native crash reports. Keep the PostHog freeze measure as the fallback if the builds are not approved by Dec 5.
+- Send new-order notifications with KakaoTalk by default and text messages as the fallback, through NAVER Cloud SENS.
+
+### Action Items
+
+| Item | Owner |
+| --- | --- |
+| Add Sentry to both apps, build and resubmit to OneStore (by Dec 2) | Hyun |
+| Add Sentry to the privacy policy before the new builds are released | Zahra |
+| Follow the SENS sender number and KakaoTalk channel reviews | Hyun |
+
+---
+
+## 2026-11-28 — OneStore links and course submission
+
+- **Record type** — Asynchronous standup via KakaoTalk
+
+### Discussion
+
+- **OneStore links.** Hyun shared the public OneStore pages for both apps: the consumer app "farmclub" and the farmer app "farmclub 농가". Testers can now install both apps from OneStore.
+- **Course submission.** Jinwoo flagged a course deliverable due the next day. Zahra prepared the team's submission package and shared it in the chat.
+- **Telemetry access.** Hyun made Zahra an admin of the PostHog project.
+
+### Decisions
+
+- None recorded.
+
+---
+
+## 2026-11-27 — New-order notifications and OneStore release
+
+- **Record type** — Asynchronous standup via KakaoTalk
+
+### Discussion
+
+- **Farmer QA (Jinwoo).** When a consumer places an order, the farmer gets no notification, so they have no way to know a new order arrived.
+- **Notification options.** Hyun listed the options: web push is hard on a plain web app; push works if the farmer installs the PWA or the store app; KakaoTalk notifications and text messages to the farmer's phone number also work. Jinwoo said a KakaoTalk notification alone would be enough. Hyun will start with KakaoTalk as the default.
+- **OneStore builds.** The consumer app on OneStore is version code 12 (internal build). The farmer app was resubmitted as version code 9 (internal build). Both apps were approved in the evening, and Hyun published them on OneStore that night.
+- **Beta farms.** One candidate farm could not be reached, so the Beta goes ahead with four farms.
+- **AI page drafting.** Jinwoo has tried one AI-drafted product page so far.
+
+### Decisions
+
+- New-order notifications for farmers use KakaoTalk by default.
+- The Beta runs with four farms.
+- Both apps are published on OneStore.
+
+### Action Items
+
+| Item | Owner |
+| --- | --- |
+| Build new-order notifications for farmers (KakaoTalk first) | Hyun |
+| Try the remaining AI-drafted product pages | Jinwoo |
+
+---
+
+## 2026-11-26 — Beta farms, consumer recruitment and OneStore status
+
+- **Record type** — Asynchronous standup via KakaoTalk
+
+### Discussion
+
+- **Beta farms.** Jinwoo reached the candidate farms by phone. Four agreed to join, one declined because its harvest is already sold out, and one has not answered yet. The team discussed whether six farms selling similar citrus would be too many for testers to choose between and for one person to support. It settled on onboarding everyone who agrees, with Jinwoo collecting farmer questions and passing them to the right teammate.
+- **Real sales.** Testers are not required to buy, but real purchases are welcome. Consumers pay the farm directly by bank transfer, and Farmclub does not take the money, so a farm loses nothing if no one buys. Jinwoo completed one real transaction with a tester the same evening. Telemetry counts only completed purchases for the purchase measures.
+- **Consumer recruitment.** Minsun proposed recruiting at least 12 consumers with an interest in buying: 6 from her network and 2 from each other member. The two Alpha testers she knows will be encouraged to try a real purchase.
+- **Farmer onboarding message.** Jinwoo shared the message he sends to farmers. It covers registering the farm, the in-app guide and the bank account, creating a product with "AI로 채우기", requesting a sale, AI reply settings with a preview, posting in the news room, and confirming deposits and shipping.
+- **OneStore.** The consumer app was approved and can be distributed. The farmer app needs changes and will be resubmitted (Hyun).
+- **Feedback.** A farmer tester again found the news room and the 1:1 chat confusing.
+- **Farmer QA (Jinwoo).** Two new findings on the farmer app: the farm profile has no way to upload a photo, and product photos are shown in a fixed aspect ratio, so images that do not match it are cropped.
+- **AI page drafting.** Zahra is reworking the AI drafting flow before merging it, and the flow will change a lot. Zahra asked Jinwoo how many product pages Jinwoo had tried so far, to try the rest the next day, and to review the new flow before the merge.
+- **Tool access.** Zahra got access to the team's PostHog project, and Hyun invited the team to the Expo organization.
+- **Other.** Jinwoo will review Minsun's fan features PR (challenges and farm warmth, #814) once it is ready. Hyun will hand an Android test phone to Minsun in class.
+
+### Decisions
+
+- Onboard all farms that agree, up to six. Four are confirmed so far.
+- Real purchases are allowed but not required. Consumers pay the farm directly.
+- Target at least 12 consumer testers.
+
+### Action Items
+
+| Item | Owner |
+| --- | --- |
+| Approve farm applications and relay farmer questions | Jinwoo |
+| Recruit 6 consumer testers | Minsun |
+| Recruit 2 consumer testers each | Zahra, Jinwoo, Hyun |
+| Fix and resubmit the farmer app to OneStore | Hyun |
+| Review the fan features PR (#814) when ready | Jinwoo |
+| Hand the Android test phone to Minsun in class | Hyun |
+| Try the remaining AI-drafted product pages and review the new drafting flow before merge | Jinwoo |
+| Triage the farmer QA findings (farm profile photo upload, product photo cropping) into the pre-Beta fixes (DEV-416) | Jinwoo |
+
+---
+
+## 2026-11-25 — TA meeting: user analysis and Alpha/Beta preparation
+
+- **Attendees** — Hyun Park, Minsun Kim, Jinwoo Jang, Zahra
+- **Record type** — TA meeting (in person), with same-day KakaoTalk preparation and follow-up
+
+### Agenda
+
+- Iteration 5 schedule and current priorities.
+- Working demo: changes since the previous version.
+- Feature testing criteria and acceptance testing (UAT cycle 2) results.
+- Page generation results and limits.
+- Beta testing plan, telemetry, server operations, and LLM contingency.
+- Documentation status and questions for the TA.
+
+### Preparation
+
+- Jinwoo shared new Farmclub emoticons for chat.
+- Minsun shared the design for fandom features: challenges and a "you are this farm's Nth follower" message, so the presentation could reference them before merge.
+- The demo reused last week's I3 vs I4 farmer and buyer flow videos, because the newest changes were not merged yet.
+- Page generation: with the revised source-reference mapping and corrected essential-fact criteria (some previously counted misses were unreasonable), essential-fact coverage on 47 known sources, run twice, rose from 246/272 (90.4%) to 263/272 (96.7%). Nine content or scoring misses remain. Partially processed sources are reported separately as processing failures, not as content errors.
+- The class announced Alpha tester sign-up for the Nov 30 in-class Alpha, due Nov 26 23:59. The Alpha assignment carries over to Beta (Dec 7–11).
+
+### TA Feedback
+
+- **App identity** — Describe the app in one or two sentences, and each core feature the same way. This matters especially for the poster.
+- **Telemetry** — Define measures from that app definition, not from whatever events exist. Example: how long it takes a consumer to follow a farm or to buy from one.
+- **Metrics** — Explain what each metric means and why it matters. A number alone is not enough.
+- **Distribution** — Browser-based access as the fallback testing route is appropriate.
+- **Page generation** — The proposed page-generation flow looks good.
+
+### Decisions
+
+- Write a one-sentence app definition and one-line feature definitions, and derive the Beta telemetry measures from them.
+- Present every metric with its definition and the question it answers.
+- Keep browser access as the Alpha/Beta fallback.
+
+### Action Items
+
+| Item | Owner |
+| --- | --- |
+| Draft the app and feature definitions for the poster | Zahra, with the team |
+| Map telemetry measures to the definitions and check existing PostHog events | Zahra, Jinwoo |
+| Finish the producer editing page | Jinwoo (done Nov 26) |
+| Contact at least four farms on Nov 26 to list real products | Jinwoo |
+| Sign up for an Alpha slot by Nov 26 23:59 | Everyone |
+
+---
+
 ## 2026-11-24 — PR #795 and generated-page review
 
 - **Record type** — Asynchronous review coordination via KakaoTalk
@@ -12,11 +200,16 @@
 - Jinwoo's PR #795 review raised page organization, repetition, the Korean quality rubric, and whether the selected essential facts were justified.
 - Zahra asked for a focused review of a few generated pages, looking at natural Korean, structure, repetition, and the relevance of the included facts. A review package was shared.
 - The current workflow extracted PDF text. Image extraction for visual polish was still in progress, so this review focused on text accuracy and naturalness.
+- Jinwoo's first review of the representative pages (not a full gold or release approval):
+  - Image-based source: the facts were kept well, but the source's distinctive writing style was lost, leaving only bare facts. Placing the origin details together looked deliberate and was welcome.
+  - PDF source: generated sentences dropped the source's connectives and transitions and read as choppy, so the connecting language should be restored. The summarizing direction itself was good.
+  - Small interpretation differences, such as how a fruit-count range was phrased, were acceptable as generated.
 
 ### Decisions
 
 - Use a small sample to assess the generated pages against the agreed quality criteria.
 - Continue image extraction as a follow-up to the text review.
+- Restore source connectives and the producer's voice in the next text pipeline revision.
 
 ### Action Items
 
@@ -24,6 +217,32 @@
 | --- | --- |
 | Review the sample for writing and content quality | Jinwoo |
 | Continue image extraction work | Zahra |
+| Restore sentence connectives and source tone in generated copy | Zahra |
+
+---
+
+## 2026-11-24 — OneStore resubmission and APK issues
+
+- **Record type** — Asynchronous coordination via KakaoTalk
+
+### Discussion
+
+- Hyun reported that the OneStore submission was rejected and that he would fix the issues and resubmit.
+- Jinwoo asked for the remaining test product listing to be taken down before the store review. Real farm products will be listed after the team contacts the participating farms.
+- Hyun's open fix was already in a PR. Jinwoo reviewed and merged it the same evening.
+- Jinwoo noted several unexpected malfunctions while building the Android APK.
+
+### Decisions
+
+- Remove test listings from public view before resubmitting to OneStore.
+
+### Action Items
+
+| Item | Owner |
+| --- | --- |
+| Fix the rejection issues and resubmit to OneStore | Hyun |
+| Contact farms to list real products | Jinwoo |
+| Follow up on APK build malfunctions | Hyun, Jinwoo |
 
 ---
 
